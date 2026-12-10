@@ -1,0 +1,24 @@
+{
+ "clean_sentences": 189,
+ "clean_kept_rate": 0.989,
+ "catch_rate_by_fault": {
+  "number_changed": {
+   "n": 89,
+   "caught": 1.0
+  },
+  "wrong_citation": {
+   "n": 189,
+   "caught": 0.984
+  },
+  "uncited_claim": {
+   "n": 189,
+   "caught": 1.0
+  },
+  "team_swapped": {
+   "n": 21,
+   "caught": 1.0
+  }
+ },
+ "catch_rate_overall": 0.994,
+ "catch_rate_nontrivial": 0.99
+}

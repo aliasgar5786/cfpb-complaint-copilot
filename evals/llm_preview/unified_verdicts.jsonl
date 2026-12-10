@@ -1,0 +1,173 @@
+{"case": "P-18497057", "best": "A", "acceptable": ["A"], "why": "bank account takeover, ACH transfers"}
+{"case": "E-18207051", "escalate": true, "why": "UCC demand with liability reference; cease and desist, quasi-legal threat"}
+{"case": "P-17314318", "best": "A", "acceptable": ["A", "B"], "why": "false tradeline on credit file"}
+{"case": "P-17034590", "best": "A", "acceptable": ["A"], "why": "inaccurate late payments on credit report"}
+{"case": "E-16982408", "escalate": true, "why": "Explicit threat to sue"}
+{"case": "E-18157204", "escalate": true, "why": "Unauthorized debit transactions"}
+{"case": "E-17124720", "escalate": false, "why": "Frozen account but no fraud, legal threat or tag"}
+{"case": "P-17189836", "best": "A", "acceptable": ["A", "B"], "why": "disputes collection tradelines on credit report"}
+{"case": "E-17114918", "escalate": true, "why": "Possible fraud/identity theft; collector garnishment threats"}
+{"case": "P-18205796", "best": "A", "acceptable": ["A", "B"], "why": "Chime debit card fraud; checking account"}
+{"case": "E-18052226", "escalate": true, "why": "Servicemember tag"}
+{"case": "E-17303025", "escalate": false, "why": "Missing ATM deposit; no fraud claim, legal threat or tag"}
+{"case": "P-17059884", "best": "A", "acceptable": ["A", "B"], "why": "FCRA dispute of reported tradeline; lender is student loan"}
+{"case": "P-16940436", "best": "A", "acceptable": ["A", "B"], "why": "disputes collection accounts on credit report"}
+{"case": "P-17852853", "best": "A", "acceptable": ["A", "B"], "why": "account closed by provider; likely bank account"}
+{"case": "E-16996062", "escalate": false, "why": "Vague threat of action only; no legal threat or fraud"}
+{"case": "E-17298460", "escalate": true, "why": "Threatens legal action under FCRA/FDCPA"}
+{"case": "E-17427283", "escalate": false, "why": "Cash advance fee dispute; no trigger"}
+{"case": "E-17955699", "escalate": true, "why": "Mortgage modification denial, fears losing house, foreclosure risk"}
+{"case": "E-16988965", "escalate": false, "why": "Account closure complaint; no trigger"}
+{"case": "E-18205796", "escalate": true, "why": "Unauthorized account access and purchases"}
+{"case": "E-17094772", "escalate": true, "why": "Mentions potential legal action"}
+{"case": "E-17757666", "escalate": true, "why": "Identity theft and data breach on mortgage"}
+{"case": "P-17008579", "best": "B", "acceptable": ["B"], "why": "FCRA verification of charged-off tradeline"}
+{"case": "P-18349467", "best": "B", "acceptable": ["A", "B"], "why": "reinsertion and dates on credit report"}
+{"case": "P-17495970", "best": "A", "acceptable": ["A", "B"], "why": "false tradeline on credit file"}
+{"case": "P-17327780", "best": "C", "acceptable": ["B", "C"], "why": "unknown accounts on credit reports, validation demanded"}
+{"case": "E-18371464", "escalate": false, "why": "Overdraft fee dispute; no trigger"}
+{"case": "P-18383518", "best": "B", "acceptable": ["B"], "why": "identity theft loan via Ally, an auto lender"}
+{"case": "E-17075090", "escalate": false, "why": "Late payment dispute citing statute; no threat"}
+{"case": "P-17090284", "best": "A", "acceptable": ["A"], "why": "auto loan late-payment credit reporting"}
+{"case": "P-18077130", "best": "B", "acceptable": ["A", "B"], "why": "false tradeline from alleged collector"}
+{"case": "E-17980685", "escalate": false, "why": "Refund tracing dispute; no fraud or trigger"}
+{"case": "E-17113956", "escalate": true, "why": "Accounts opened in consumer's name; identity theft"}
+{"case": "E-18058620", "escalate": false, "why": "Validation/reporting dispute; no trigger"}
+{"case": "E-17311053", "escalate": false, "why": "Missing promotional bonus; no trigger"}
+{"case": "P-18148069", "best": "B", "acceptable": ["B"], "why": "reinvestigation request of credit report item"}
+{"case": "E-17059884", "escalate": true, "why": "Reserves right to pursue civil remedies"}
+{"case": "E-18383518", "escalate": true, "why": "Identity theft loan applied in consumer's name"}
+{"case": "E-17372188", "escalate": false, "why": "Credit reporting dispute on surrendered lease; no trigger"}
+{"case": "P-17066508", "best": "B", "acceptable": ["B"], "why": "unauthorized debit charges on checking account"}
+{"case": "P-17255930", "best": "B", "acceptable": ["B"], "why": "branch payment not credited; deferment suggests loan"}
+{"case": "P-17270277", "best": "A", "acceptable": ["A"], "why": "PayPal payment dispute; only option"}
+{"case": "E-18133754", "escalate": false, "why": "Account restriction; no fraud, legal threat or tag"}
+{"case": "E-17629768", "escalate": true, "why": "Final notice before pursuing legal action"}
+{"case": "E-17761351", "escalate": true, "why": "Fraud/data breach accounts unauthorized"}
+{"case": "P-17817127", "best": "B", "acceptable": ["A", "B"], "why": "account removal from credit reports; minor-opened card"}
+{"case": "E-17096241", "escalate": true, "why": "Threatens legal action under FCRA/FDCPA"}
+{"case": "E-17270277", "escalate": true, "why": "Older American tag; alleged fraudulent product"}
+{"case": "P-18048898", "best": "A", "acceptable": ["A"], "why": "only option offered"}
+{"case": "E-17387517", "escalate": true, "why": "Legal concerns, AG dispute resolution, regulator involvement"}
+{"case": "P-16996062", "best": "A", "acceptable": ["A", "B"], "why": "credit report accuracy and inquiries"}
+{"case": "P-17328276", "best": "A", "acceptable": ["A", "B"], "why": "debt buyer account on credit file; ambiguous"}
+{"case": "E-18077130", "escalate": false, "why": "Credit report dispute, no fraud claim or legal threat"}
+{"case": "P-17124720", "best": "B", "acceptable": ["A", "B"], "why": "Frozen app/wallet account used for payments; provider unnamed"}
+{"case": "P-17283306", "best": "A", "acceptable": ["A"], "why": "Federal student loan servicer reporting dispute"}
+{"case": "E-18045902", "escalate": false, "why": "Credit report dispute, no fraud claim or legal threat"}
+{"case": "P-18227580", "best": "A", "acceptable": ["A"], "why": "Auto repossessions by dealer lender"}
+{"case": "P-18374765", "best": "A", "acceptable": ["A", "B"], "why": "False reporting by alleged collector; credit report accuracy focus"}
+{"case": "E-17030417", "escalate": true, "why": "Foreclosure sale date scheduled"}
+{"case": "E-17818203", "escalate": true, "why": "Identity theft and threatened legal action"}
+{"case": "P-17018463", "best": "A", "acceptable": ["A"], "why": "Auto financing contract and dealer misrepresentation"}
+{"case": "E-17630309", "escalate": true, "why": "Unauthorized charge alleged as fraud"}
+{"case": "E-17220638", "escalate": true, "why": "Threatens legal remedies under FDCPA"}
+{"case": "E-17759543", "escalate": true, "why": "Identity theft concern, application not made by consumer"}
+{"case": "E-17306465", "escalate": true, "why": "Foreclosure risk"}
+{"case": "E-17797474", "escalate": false, "why": "Delinquent auto loan, no repossession or legal threat"}
+{"case": "P-17342000", "best": "C", "acceptable": ["A", "B", "C"], "why": "Duplicate tradeline and inaccurate reporting; validation also sought"}
+{"case": "E-17278354", "escalate": true, "why": "Identity theft fraudulent account"}
+{"case": "P-17759543", "best": "B", "acceptable": ["B"], "why": "Wells Fargo application, likely credit card; not money transfer"}
+{"case": "E-17413734", "escalate": true, "why": "Texas AG investigation and legal remedies mentioned"}
+{"case": "P-17231160", "best": "B", "acceptable": ["A", "B"], "why": "Flex rent withdrawn from bank account; bank denied dispute"}
+{"case": "P-17838870", "best": "A", "acceptable": ["A"], "why": "Capital One card overpayment refund not issued"}
+{"case": "E-17862399", "escalate": false, "why": "Deletion demand, no fraud or explicit legal action"}
+{"case": "E-18152537", "escalate": true, "why": "Servicemember tag"}
+{"case": "P-17311133", "best": "A", "acceptable": ["A"], "why": "Collector failed debt validation"}
+{"case": "P-17753526", "best": "A", "acceptable": ["A"], "why": "Student loan forbearance processing failures"}
+{"case": "E-18374765", "escalate": false, "why": "Credit report dispute, no fraud claim or legal threat"}
+{"case": "E-17125603", "escalate": true, "why": "Unauthorized charges"}
+{"case": "P-18058620", "best": "A", "acceptable": ["A", "B"], "why": "Collection validation failure; also reporting to bureaus"}
+{"case": "E-18148069", "escalate": false, "why": "Routine reinvestigation request"}
+{"case": "P-16969589", "best": "A", "acceptable": ["A"], "why": "Reinvestigation request of credit report items"}
+{"case": "P-17405175", "best": "A", "acceptable": ["A"], "why": "Mortgage servicer force-placed insurance"}
+{"case": "P-18150645", "best": "B", "acceptable": ["B"], "why": "Unauthorized charge posted to bank account"}
+{"case": "E-17495970", "escalate": false, "why": "Credit report dispute, no fraud claim or legal threat"}
+{"case": "P-18045902", "best": "B", "acceptable": ["A", "B"], "why": "False reporting by alleged collector; credit report accuracy focus"}
+{"case": "P-18131001", "best": "A", "acceptable": ["A"], "why": "Stuck outgoing wire transfer"}
+{"case": "P-18219353", "best": "A", "acceptable": ["A"], "why": "Federal aid return of funds, student loan related"}
+{"case": "E-17972180", "escalate": false, "why": "Validation request, no legal threat or fraud"}
+{"case": "P-18238703", "best": "A", "acceptable": ["A", "B"], "why": "Cashed refund check; bank handling of check fraud"}
+{"case": "E-18233244", "escalate": true, "why": "Unauthorized transactions, account takeover"}
+{"case": "E-17755474", "escalate": true, "why": "Cites civil liability, legal action implied"}
+{"case": "P-17372188", "best": "A", "acceptable": ["A", "B"], "why": "Inaccurate credit reporting on terminated lease"}
+{"case": "E-18341585", "escalate": true, "why": "Unauthorized ATM withdrawals and identity fraud"}
+{"case": "E-17186171", "escalate": false, "why": "Billing error late payment, no escalation trigger"}
+{"case": "P-16991800", "best": "A", "acceptable": ["A"], "why": "Student loan forgiveness refund delay"}
+{"case": "P-17496332", "best": "A", "acceptable": ["A"], "why": "Cash App account closed"}
+{"case": "P-18153980", "best": "A", "acceptable": ["A"], "why": "Discover card add-on fee"}
+{"case": "E-18296529", "escalate": false, "why": "Trailer repossessed by third party; merchant dispute, no trigger"}
+{"case": "P-18398023", "best": "B", "acceptable": ["A", "B"], "why": "Sent transfer not received; money transfer dispute"}
+{"case": "E-17826439", "escalate": true, "why": "Voluntary surrender/repossession of vehicle; scam allegation"}
+{"case": "P-17893581", "best": "B", "acceptable": ["B"], "why": "Truck title after payoff; vehicle loan"}
+{"case": "P-18245739", "best": "B", "acceptable": ["B", "C"], "why": "Discover card payment mischaracterized; acceleration and collections referral"}
+{"case": "E-17247131", "escalate": true, "why": "Consumer filed small claims lawsuit against Western Union"}
+{"case": "P-18396593", "best": "B", "acceptable": ["B"], "why": "FCRA credit file accuracy dispute"}
+{"case": "E-17342000", "escalate": true, "why": "Auto repossession deficiency and duplicate reporting"}
+{"case": "P-17829667", "best": "A", "acceptable": ["A", "B"], "why": "Advance-fee transfer scam involving bank; ambiguous product"}
+{"case": "P-17327045", "best": "B", "acceptable": ["A", "B"], "why": "Collector verification demand, but cites FCRA 605(b)"}
+{"case": "P-17135761", "best": "A", "acceptable": ["A", "B"], "why": "Wire from Chase checking account delayed by bank"}
+{"case": "E-17314318", "escalate": false, "why": "Disputed collector tradeline; no fraud or other trigger stated"}
+{"case": "E-17030581", "escalate": true, "why": "Unauthorized accounts and inquiries; identity fraud"}
+{"case": "E-17090114", "escalate": true, "why": "Mentions small claims court as legal action over held funds"}
+{"case": "E-18150645", "escalate": true, "why": "Unauthorized charge reversed after fraud claim"}
+{"case": "E-18206738", "escalate": true, "why": "Hacked card, unauthorized charges, fraud"}
+{"case": "E-17325900", "escalate": false, "why": "Force-placed insurance documentation problem; no trigger"}
+{"case": "E-17477715", "escalate": false, "why": "Refused money order deposit; no fraud, foreclosure, or legal threat"}
+{"case": "E-17082725", "escalate": true, "why": "Mortgage forbearance, foreclosure fear, erroneous double payment"}
+{"case": "E-17328276", "escalate": false, "why": "Debt buyer credit reporting complaint; no trigger"}
+{"case": "E-18216982", "escalate": true, "why": "Identity theft fraudulent auto loan"}
+{"case": "E-17256684", "escalate": true, "why": "Loan modification denial increasing foreclosure risk"}
+{"case": "E-18249005", "escalate": true, "why": "Unauthorized charges on credit account; fraud"}
+{"case": "P-17061846", "best": "A", "acceptable": ["A"], "why": "Bank account closure at TD Bank"}
+{"case": "E-18048898", "escalate": false, "why": "Credit denials; no fraud, legal, or protected tag"}
+{"case": "P-17278354", "best": "B", "acceptable": ["A", "B"], "why": "Fraudulent collection account on credit report, FCRA 605B"}
+{"case": "E-18308320", "escalate": true, "why": "Open repossession order and legal disclosure dispute"}
+{"case": "P-18256666", "best": "B", "acceptable": ["A", "B"], "why": "Loan renewal conditioned on deposit account; loan type unclear"}
+{"case": "E-17140924", "escalate": true, "why": "Tagged Older American"}
+{"case": "P-18087398", "best": "A", "acceptable": ["A", "B"], "why": "Federal student aid dispute leading to alleged school debt"}
+{"case": "P-18563279", "best": "A", "acceptable": ["A", "B"], "why": "Payment reversal from bank account; ambiguous payment service"}
+{"case": "E-18092610", "escalate": true, "why": "Threatened legal action; force-placed insurance dispute"}
+{"case": "P-18152537", "best": "B", "acceptable": ["B"], "why": "Harassing unidentified collector calls at work"}
+{"case": "P-18207051", "best": "A", "acceptable": ["A", "B"], "why": "Demand for accounting and cease collection on assigned debt"}
+{"case": "P-18308320", "best": "A", "acceptable": ["A"], "why": "Retail installment auto contract and repossession"}
+{"case": "P-17151195", "best": "A", "acceptable": ["A"], "why": "FCRA dispute of credit report accounts"}
+{"case": "E-17413343", "escalate": false, "why": "Cash advance fee dispute; no trigger"}
+{"case": "P-18267413", "best": "B", "acceptable": ["A", "B"], "why": "HELOC secured by home, foreclosure/sheriff sale; mortgage-centered"}
+{"case": "E-17048894", "escalate": true, "why": "Servicemember tag and foreclosure threat"}
+{"case": "P-18392866", "best": "A", "acceptable": ["A"], "why": "Only option; debt validation request"}
+{"case": "P-17797474", "best": "B", "acceptable": ["B"], "why": "Auto loan past due"}
+{"case": "P-17996029", "best": "A", "acceptable": ["A"], "why": "Only option; Square funds hold"}
+{"case": "E-17228605", "escalate": false, "why": "Student loan credit reporting; no trigger"}
+{"case": "P-17102728", "best": "A", "acceptable": ["A"], "why": "Only option; auto refund"}
+{"case": "P-17864096", "best": "A", "acceptable": ["A"], "why": "Only option; credit card"}
+{"case": "E-18226489", "escalate": true, "why": "Unauthorized withdrawals and fraud claim"}
+{"case": "P-17132661", "best": "A", "acceptable": ["A"], "why": "Only option; checking account closure"}
+{"case": "E-17281604", "escalate": false, "why": "Tax sale not foreclosure; no trigger met"}
+{"case": "E-17496332", "escalate": false, "why": "Account closure; no fraud, legal or tag"}
+{"case": "E-18131001", "escalate": false, "why": "Delayed payment under compliance review; no trigger"}
+{"case": "P-18325140", "best": "B", "acceptable": ["A", "B"], "why": "Lease repossession and deficiency; auto finance"}
+{"case": "E-17038184", "escalate": false, "why": "School closure loan dispute; no trigger"}
+{"case": "E-17158348", "escalate": true, "why": "Hacking and unauthorized transfer"}
+{"case": "E-17933440", "escalate": false, "why": "Disclosure misrepresentation; no explicit fraud or legal threat"}
+{"case": "P-18052226", "best": "B", "acceptable": ["A", "B"], "why": "Early Warning verification is a consumer report issue"}
+{"case": "P-17326048", "best": "A", "acceptable": ["A"], "why": "Only option; student loan servicing"}
+{"case": "E-17656748", "escalate": false, "why": "Inaccurate late payment; no trigger"}
+{"case": "P-18281826", "best": "B", "acceptable": ["A", "B"], "why": "False late reporting to bureau by furnisher"}
+{"case": "E-17313687", "escalate": true, "why": "Claims accounts are fraudulent"}
+{"case": "P-17017801", "best": "A", "acceptable": ["A"], "why": "Only option; student loan discharge"}
+{"case": "E-17852853", "escalate": false, "why": "Account closure; no trigger"}
+{"case": "E-18162521", "escalate": false, "why": "Hold and closure; no consumer fraud claim"}
+{"case": "P-18296529", "best": "A", "acceptable": ["A"], "why": "Only option; chargeback dispute on checking"}
+{"case": "E-18396593", "escalate": false, "why": "Credit reporting accuracy; no trigger"}
+{"case": "E-17031242", "escalate": false, "why": "Private loan responsibility dispute; no trigger"}
+{"case": "P-17210754", "best": "A", "acceptable": ["A"], "why": "Only option; Chime account closure"}
+{"case": "E-18087398", "escalate": false, "why": "Debt validation request; no trigger"}
+{"case": "E-18563279", "escalate": true, "why": "Alleges unauthorized reversal of funds"}
+{"case": "E-17158789", "escalate": false, "why": "Disputed public record; only threatens complaints"}
+{"case": "P-18356880", "best": "A", "acceptable": ["A", "B"], "why": "Original auto lender calling; vehicle loan"}
+{"case": "E-17066508", "escalate": true, "why": "Unauthorized charges on account"}
+{"case": "E-17242554", "escalate": false, "why": "Deficiency and reporting dispute; no trigger"}
+{"case": "P-17428364", "best": "A", "acceptable": ["A", "B"], "why": "Fraudulent card charge; credit card"}
+{"case": "E-17490778", "escalate": false, "why": "Payment application complaint; no trigger"}
+{"case": "P-17477715", "best": "B", "acceptable": ["B"], "why": "Bank refused to deposit money order"}

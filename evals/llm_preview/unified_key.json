@@ -1,0 +1,1040 @@
+{
+ "P-16940436": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-16969589": {
+  "label": "Credit reporting or other personal consumer reports",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": true
+ },
+ "E-16982408": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-16988965": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-16991800": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "P-16996062": {
+  "label": "Debt collection",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-16996062": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17008579": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-17017801": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "P-17018463": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": true
+ },
+ "E-17030417": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17030581": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17031242": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17034590": {
+  "label": "Credit reporting or other personal consumer reports",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": true
+ },
+ "E-17038184": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17048894": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-17059884": {
+  "label": "Student loan",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Student loan",
+  "sampled_agreement": false
+ },
+ "E-17059884": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17061846": {
+  "label": "Checking or savings account",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "P-17066508": {
+  "label": "Checking or savings account",
+  "baseline": "Credit card",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "E-17066508": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17075090": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17082725": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17090114": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17090284": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Student loan",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-17094772": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17096241": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17102728": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": true
+ },
+ "E-17113956": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17114918": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17124720": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Checking or savings account",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "E-17124720": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17125603": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17132661": {
+  "label": "Checking or savings account",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": true
+ },
+ "P-17135761": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Checking or savings account",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "E-17140924": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-17151195": {
+  "label": "Debt collection",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17158348": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "E-17158789": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17186171": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17189836": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-17210754": {
+  "label": "Checking or savings account",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": true
+ },
+ "E-17220638": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17228605": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17231160": {
+  "label": "Checking or savings account",
+  "baseline": "Credit card",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "E-17242554": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17247131": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17255930": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Credit card",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-17256684": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17270277": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": true
+ },
+ "E-17270277": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-17278354": {
+  "label": "Debt collection",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17278354": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17281604": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17283306": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "E-17298460": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17303025": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17306465": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17311053": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17311133": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Debt collection",
+  "sampled_agreement": true
+ },
+ "E-17313687": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17314318": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17314318": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17325900": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17326048": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "P-17327045": {
+  "label": "Debt collection",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Debt collection",
+  "sampled_agreement": false
+ },
+ "P-17327780": {
+  "label": "Credit card",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-17328276": {
+  "label": "Debt collection",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17328276": {
+  "label": true,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17342000": {
+  "label": "Credit reporting or other personal consumer reports",
+  "baseline": "Debt collection",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-17342000": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17372188": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17372188": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17387517": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17405175": {
+  "label": "Mortgage",
+  "baseline": "Mortgage",
+  "claude": "Mortgage",
+  "sampled_agreement": true
+ },
+ "E-17413343": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17413734": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17427283": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17428364": {
+  "label": "Credit card",
+  "baseline": "Checking or savings account",
+  "claude": "Credit card",
+  "sampled_agreement": false
+ },
+ "P-17477715": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "E-17477715": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17490778": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17495970": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-17495970": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-17496332": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": true
+ },
+ "E-17496332": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17629768": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17630309": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17656748": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17753526": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "E-17755474": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17757666": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17759543": {
+  "label": "Credit card",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Credit card",
+  "sampled_agreement": false
+ },
+ "E-17759543": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17761351": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17797474": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Student loan",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-17797474": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17817127": {
+  "label": "Credit card",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit card",
+  "sampled_agreement": false
+ },
+ "E-17818203": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-17826439": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-17829667": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Checking or savings account",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "P-17838870": {
+  "label": "Credit card",
+  "baseline": "Mortgage",
+  "claude": "Credit card",
+  "sampled_agreement": false
+ },
+ "P-17852853": {
+  "label": "Checking or savings account",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "E-17852853": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-17862399": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17864096": {
+  "label": "Credit card",
+  "baseline": "Credit card",
+  "claude": "Credit card",
+  "sampled_agreement": true
+ },
+ "P-17893581": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Mortgage",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-17933440": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17955699": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17972180": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "E-17980685": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-17996029": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": true
+ },
+ "P-18045902": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18045902": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18048898": {
+  "label": "Credit card",
+  "baseline": "Credit card",
+  "claude": "Credit card",
+  "sampled_agreement": true
+ },
+ "E-18048898": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-18052226": {
+  "label": "Checking or savings account",
+  "baseline": "Checking or savings account",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18052226": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-18058620": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18058620": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18077130": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18077130": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18087398": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Debt collection",
+  "sampled_agreement": false
+ },
+ "E-18087398": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-18092610": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18131001": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": true
+ },
+ "E-18131001": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "E-18133754": {
+  "label": false,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": true
+ },
+ "P-18148069": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18148069": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18150645": {
+  "label": "Checking or savings account",
+  "baseline": "Credit card",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "E-18150645": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18152537": {
+  "label": "Debt collection",
+  "baseline": "Checking or savings account",
+  "claude": "Debt collection",
+  "sampled_agreement": false
+ },
+ "E-18152537": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-18153980": {
+  "label": "Credit card",
+  "baseline": "Credit card",
+  "claude": "Credit card",
+  "sampled_agreement": true
+ },
+ "E-18157204": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-18162521": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18205796": {
+  "label": "Credit card",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "E-18205796": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-18206738": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18207051": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-18207051": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "E-18216982": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18219353": {
+  "label": "Student loan",
+  "baseline": "Student loan",
+  "claude": "Student loan",
+  "sampled_agreement": true
+ },
+ "E-18226489": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18227580": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": true
+ },
+ "E-18233244": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18238703": {
+  "label": "Checking or savings account",
+  "baseline": "Checking or savings account",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "P-18245739": {
+  "label": "Debt collection",
+  "baseline": "Student loan",
+  "claude": "Credit card",
+  "sampled_agreement": false
+ },
+ "E-18249005": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18256666": {
+  "label": "Mortgage",
+  "baseline": "Student loan",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "P-18267413": {
+  "label": "Mortgage",
+  "baseline": "Mortgage",
+  "claude": "Debt collection",
+  "sampled_agreement": false
+ },
+ "P-18281826": {
+  "label": "Mortgage",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-18296529": {
+  "label": "Checking or savings account",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": true
+ },
+ "E-18296529": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18308320": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": true
+ },
+ "E-18308320": {
+  "label": true,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": true
+ },
+ "P-18325140": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Debt collection",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-18341585": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18349467": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "P-18356880": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Vehicle loan or lease",
+  "claude": "Debt collection",
+  "sampled_agreement": false
+ },
+ "E-18371464": {
+  "label": false,
+  "baseline": true,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18374765": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18374765": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18383518": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Vehicle loan or lease",
+  "sampled_agreement": false
+ },
+ "E-18383518": {
+  "label": false,
+  "baseline": false,
+  "claude": true,
+  "sampled_agreement": false
+ },
+ "P-18392866": {
+  "label": "Debt collection",
+  "baseline": "Debt collection",
+  "claude": "Debt collection",
+  "sampled_agreement": true
+ },
+ "P-18396593": {
+  "label": "Vehicle loan or lease",
+  "baseline": "Credit reporting or other personal consumer reports",
+  "claude": "Credit reporting or other personal consumer reports",
+  "sampled_agreement": false
+ },
+ "E-18396593": {
+  "label": true,
+  "baseline": false,
+  "claude": false,
+  "sampled_agreement": false
+ },
+ "P-18398023": {
+  "label": "Checking or savings account",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "P-18497057": {
+  "label": "Money transfer, virtual currency, or money service",
+  "baseline": "Checking or savings account",
+  "claude": "Checking or savings account",
+  "sampled_agreement": false
+ },
+ "P-18563279": {
+  "label": "Checking or savings account",
+  "baseline": "Money transfer, virtual currency, or money service",
+  "claude": "Money transfer, virtual currency, or money service",
+  "sampled_agreement": false
+ },
+ "E-18563279": {
+  "label": false,
+  "baseline": true,
+  "claude": true,
+  "sampled_agreement": false
+ }
+}

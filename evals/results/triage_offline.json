@@ -1,0 +1,3945 @@
+{
+ "summary": {
+  "system": "baseline_tfidf_lr",
+  "n": 200,
+  "failures": 0,
+  "product_accuracy": 0.81,
+  "product_macro_f1": 0.809,
+  "issue_accuracy": 0.505,
+  "routing_exact_match": 0.57,
+  "priority_accuracy": 0.67,
+  "escalation_precision": 0.45,
+  "escalation_recall": 0.72,
+  "escalation_f1": 0.554,
+  "gold_escalation_rate": 0.25,
+  "seconds_per_complaint": 0.0008
+ },
+ "rows": [
+  {
+   "complaint_id": "17158348",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Unauthorized transactions or other transaction problem",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17428364",
+   "gold_product": "Credit card",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17802730",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Trouble using your card",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18398023",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17255930",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Credit card",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17494224",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17132661",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Closing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17413343",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Fees or interest",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17125603",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18374765",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Fraud Investigations"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18497057",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Unauthorized transactions or other transaction problem",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17231160",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a lender or other company charging your account",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17114768",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Problems at the end of the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18205796",
+   "gold_product": "Credit card",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17311133",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16991972",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Other transaction problem",
+   "pred_issue": "Other transaction problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18028767",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Fraud or scam",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P1",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Military Lending Desk",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17752883",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Managing, opening, or closing your mobile wallet account",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17127705",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17884861",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Repossession",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17372188",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17124720",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17495970",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Fraud Investigations"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17996029",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17140924",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17449786",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Fees or interest",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17829667",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Unexpected or other fees",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Legal Review",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17933440",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Closing on a mortgage",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17328276",
+   "gold_product": "Debt collection",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Took or threatened to take negative or legal action",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance",
+    "Legal Review"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16996062",
+   "gold_product": "Debt collection",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Took or threatened to take negative or legal action",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P2",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Legal Review"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17256684",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Struggling to pay mortgage",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17031242",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Legal Review",
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17656748",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17405175",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17038184",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17048894",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Military Lending Desk",
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16969589",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17955699",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Struggling to pay mortgage",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18133754",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17477715",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Problem with customer service",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18052226",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Opening an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18048898",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Getting a credit card",
+   "pred_issue": "Other features, terms, or problems",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17318532",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18245739",
+   "gold_product": "Debt collection",
+   "pred_product": "Student loan",
+   "gold_issue": "False statements or representation",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18219353",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17082725",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17278354",
+   "gold_product": "Debt collection",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Electronic communications",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17832107",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Repossession",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17220638",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17077202",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Repossession",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18349467",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "False statements or representation",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17490778",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17852853",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Closing an account",
+   "pred_issue": "Other transaction problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17313687",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17427283",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Unauthorized transactions or other transaction problem",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17030417",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18301369",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18341585",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17755474",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18308320",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Repossession",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17817127",
+   "gold_product": "Credit card",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Getting a credit card",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18358955",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Fees or interest",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18152537",
+   "gold_product": "Debt collection",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Communication tactics",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17228605",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Credit monitoring or identity theft protection services",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17189836",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Written notification about debt",
+   "pred_issue": "Written notification about debt",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18058257",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Unable to get your credit report or credit score",
+   "pred_issue": "Problem with a company's investigation into an existing problem",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18310555",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17314318",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Fraud Investigations"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17149569",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "False statements or representation",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17303025",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17757666",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Closing on a mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17353075",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Getting a loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17018463",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Getting a loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Fraud Investigations",
+    "Legal Review",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18206738",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Getting a credit card",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17826439",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18160610",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17059884",
+   "gold_product": "Student loan",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18150645",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Credit card",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17630309",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18375430",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17326048",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18325140",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Debt collection",
+   "gold_issue": "Repossession",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18073048",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Unauthorized transactions or other transaction problem",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17837036",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "False statements or representation",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16991536",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17031080",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Trouble using your card",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17061846",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Closing an account",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17327045",
+   "gold_product": "Debt collection",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Electronic communications",
+   "pred_issue": "Problem with a company's investigation into an existing problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18281826",
+   "gold_product": "Mortgage",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18249005",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18162521",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16980923",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18058620",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Took or threatened to take negative or legal action",
+   "pred_issue": "Took or threatened to take negative or legal action",
+   "gold_priority": "P2",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Legal Review"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18238703",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations",
+    "Legal Review",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18392866",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Collections Compliance",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18207051",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Written notification about debt",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18160920",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Fraud or scam",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16940436",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Written notification about debt",
+   "pred_issue": "Written notification about debt",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18267413",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16991800",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18256666",
+   "gold_product": "Mortgage",
+   "pred_product": "Student loan",
+   "gold_issue": "Applying for a mortgage or refinancing an existing mortgage",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17413734",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Legal Review",
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17186893",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Fraud or scam",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18356880",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Repossession",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17319136",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Fees or interest",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18233244",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Other transaction problem",
+   "pred_issue": "Other transaction problem",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18563279",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Problem with a lender or other company charging your account",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17075090",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Problem with a company's investigation into an existing problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17102728",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Problems at the end of the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17893581",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Mortgage",
+   "gold_issue": "Problems at the end of the loan or lease",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17247131",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Problem with customer service",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Legal Review",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18383518",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Getting a loan or lease",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17904140",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Money was not available when promised",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18396593",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Repossession",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17038581",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Struggling to pay your bill",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18077130",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Fraud Investigations"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17838870",
+   "gold_product": "Credit card",
+   "pred_product": "Mortgage",
+   "gold_issue": "Other features, terms, or problems",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17287548",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17629768",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18470495",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a purchase shown on your statement",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Card Services",
+    "Military Lending Desk"
+   ],
+   "pred_teams": [
+    "Card Services",
+    "Military Lending Desk"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18050042",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17972180",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Took or threatened to take negative or legal action",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P2",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Legal Review"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18226489",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17121819",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18037066",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17186171",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17516056",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18147583",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17069851",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18006589",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Struggling to repay your loan",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17281604",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17008579",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Getting a loan or lease",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16988965",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Closing your account",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17614832",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17270277",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Fraud or scam",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17096241",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16995500",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "pred_issue": "Trouble accessing funds in your mobile or digital wallet",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17655537",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17017801",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Military Lending Desk",
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17158789",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18045902",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance",
+    "Fraud Investigations"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17327780",
+   "gold_product": "Credit card",
+   "pred_product": "Debt collection",
+   "gold_issue": "Getting a credit card",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Collections Compliance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17283306",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17066508",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a lender or other company charging your account",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17753526",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17306465",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Struggling to pay mortgage",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17514116",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17268348",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18216982",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Getting a loan or lease",
+   "pred_issue": "Getting a loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17620953",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18153980",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Fees or interest",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17298460",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17030581",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18148069",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Repossession",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P1",
+   "pred_priority": "P3",
+   "gold_escalate": true,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17761351",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17862399",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Problem with a company's investigation into an existing problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17875471",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17113956",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18296529",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17159665",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17090114",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16965171",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Problem with a purchase shown on your statement",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17491780",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17302002",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Fraud or scam",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P1",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Fraud Investigations",
+    "Military Lending Desk",
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Military Lending Desk",
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17210754",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Closing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18092610",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Fraud Investigations",
+    "Legal Review",
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17034590",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17864096",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17756926",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17081046",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Other features, terms, or problems",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18306117",
+   "gold_product": "Credit card",
+   "pred_product": "Credit card",
+   "gold_issue": "Closing your account",
+   "pred_issue": "Fees or interest",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Card Services"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17980685",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Other transaction problem",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17818203",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Fraud Investigations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17759852",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to repay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17094772",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Improper use of your report",
+   "pred_issue": "Improper use of your report",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18087398",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17757334",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17387517",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Legal Review",
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17135761",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Other transaction problem",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P2",
+   "pred_priority": "P2",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Payments and Digital Wallet",
+    "Vulnerable Customers"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Vulnerable Customers"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18247957",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17759543",
+   "gold_product": "Credit card",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Getting a credit card",
+   "pred_issue": "Fraud or scam",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Card Services"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17891843",
+   "gold_product": "Student loan",
+   "pred_product": "Student loan",
+   "gold_issue": "Dealing with your lender or servicer",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Student Lending"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17342000",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Debt collection",
+   "gold_issue": "Incorrect information on your report",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Collections Compliance",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17114918",
+   "gold_product": "Debt collection",
+   "pred_product": "Debt collection",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Attempts to collect debt not owed",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Collections Compliance",
+    "Fraud Investigations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17797474",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Student loan",
+   "gold_issue": "Struggling to pay your loan",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17470106",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18227580",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Repossession",
+   "pred_issue": "Repossession",
+   "gold_priority": "P1",
+   "pred_priority": "P1",
+   "gold_escalate": true,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17496332",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Other transaction problem",
+   "pred_issue": "Unauthorized transactions or other transaction problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18371464",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Problem caused by your funds being low",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17089714",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17311053",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Opening an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17242554",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Vehicle loan or lease",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Managing the loan or lease",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Auto Finance"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18131001",
+   "gold_product": "Money transfer, virtual currency, or money service",
+   "pred_product": "Money transfer, virtual currency, or money service",
+   "gold_issue": "Money was not available when promised",
+   "pred_issue": "Other transaction problem",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "pred_teams": [
+    "Payments and Digital Wallet"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "16982408",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P2",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Legal Review"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17796148",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17090284",
+   "gold_product": "Vehicle loan or lease",
+   "pred_product": "Student loan",
+   "gold_issue": "Managing the loan or lease",
+   "pred_issue": "Dealing with your lender or servicer",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Auto Finance"
+   ],
+   "pred_teams": [
+    "Student Lending"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17325900",
+   "gold_product": "Mortgage",
+   "pred_product": "Mortgage",
+   "gold_issue": "Trouble during payment process",
+   "pred_issue": "Trouble during payment process",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Mortgage Servicing"
+   ],
+   "pred_teams": [
+    "Mortgage Servicing"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17560085",
+   "gold_product": "Credit reporting or other personal consumer reports",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Problem with a company's investigation into an existing problem",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "18157204",
+   "gold_product": "Checking or savings account",
+   "pred_product": "Checking or savings account",
+   "gold_issue": "Managing an account",
+   "pred_issue": "Managing an account",
+   "gold_priority": "P3",
+   "pred_priority": "P1",
+   "gold_escalate": false,
+   "pred_escalate": true,
+   "gold_teams": [
+    "Deposit Operations"
+   ],
+   "pred_teams": [
+    "Deposit Operations",
+    "Fraud Investigations"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  },
+  {
+   "complaint_id": "17151195",
+   "gold_product": "Debt collection",
+   "pred_product": "Credit reporting or other personal consumer reports",
+   "gold_issue": "Attempts to collect debt not owed",
+   "pred_issue": "Incorrect information on your report",
+   "gold_priority": "P3",
+   "pred_priority": "P3",
+   "gold_escalate": false,
+   "pred_escalate": false,
+   "gold_teams": [
+    "Collections Compliance"
+   ],
+   "pred_teams": [
+    "Credit Bureau Disputes"
+   ],
+   "consistent": true,
+   "reply_draft": ""
+  }
+ ]
+}

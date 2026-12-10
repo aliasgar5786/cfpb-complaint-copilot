@@ -1,0 +1,59 @@
+{
+ "label_audit": {
+  "product_disputed": {
+   "n": 54,
+   "label_upheld": 27,
+   "unclear": 0
+  },
+  "product_sampled_agreements": {
+   "n": 25,
+   "label_upheld": 25,
+   "unclear": 0
+  },
+  "escalation_disputed": {
+   "n": 69,
+   "label_upheld": 13,
+   "unclear": 0
+  },
+  "escalation_sampled_agreements": {
+   "n": 25,
+   "label_upheld": 24,
+   "unclear": 0
+  }
+ },
+ "baseline_tfidf_lr": {
+  "raw_label_product_acc": 0.81,
+  "raw_label_escalation_f1": 0.554,
+  "product_acc_strict": 0.835,
+  "product_acc_strict_ci95": [
+   0.78,
+   0.885
+  ],
+  "product_acc_lenient": 0.935,
+  "escalation_precision": 0.863,
+  "escalation_recall": 0.873,
+  "escalation_f1": 0.868,
+  "escalation_cases_scored": 200
+ },
+ "claude_opus_5_5_preview": {
+  "raw_label_product_acc": 0.83,
+  "raw_label_escalation_f1": 0.543,
+  "product_acc_strict": 0.945,
+  "product_acc_strict_ci95": [
+   0.915,
+   0.975
+  ],
+  "product_acc_lenient": 1.0,
+  "escalation_precision": 0.949,
+  "escalation_recall": 0.949,
+  "escalation_f1": 0.949,
+  "escalation_cases_scored": 200
+ },
+ "claude_minus_baseline_product_strict": {
+  "mean": 0.11,
+  "ci95": [
+   0.055,
+   0.17
+  ]
+ }
+}
