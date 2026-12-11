@@ -1,0 +1,15 @@
+# Go/no-go gates from the pilot charter (02_pilot_charter.md). The shadow replay and the weekly pilot report read
+# these numbers; change them here, not in code. Each gate is checked against the whole shadow period.
+gates:
+  - name: Auto-route accuracy
+    metric: auto_route_accuracy
+    min: 0.95          # of the complaints the copilot routes on its own, at least 95% go to the right product team
+  - name: Escalation recall
+    metric: escalation_recall
+    min: 0.95          # a missed escalation (fraud, foreclosure, servicemember...) is the costliest error
+  - name: Missed escalations
+    metric: missed_escalations
+    max: 3             # absolute cap over the shadow period; each one gets a written root cause
+  - name: Auto-routed share
+    metric: auto_routed_share
+    min: 0.70          # below this the copilot saves too little analyst time to be worth running

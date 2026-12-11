@@ -190,6 +190,11 @@ python -m evals.run_eval all --wandb   # optional: log runs to Weights & Biases
 
 ## Deploying this at a real complaint team
 
+**New: a full deployment kit is in [`deployment/`](deployment/README.md)** (discovery guide, pilot charter with
+go/no-go gates, playbook, Day-0 checklist, RACI, executive readout, and a shadow-mode replay). The replay's finding:
+neither system alone passes the gates, but auto-routing only when the baseline and Claude agree handles 80% of
+complaints at 99.4% accuracy and catches 97.5% of escalations.
+
 What I would change before this touched real complaints:
 
 * **Start in shadow mode.** Run triage on every new complaint for a few weeks without acting on it, and compare

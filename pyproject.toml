@@ -3,7 +3,7 @@ name = "complaint-ops-copilot"
 version = "0.1.0"
 description = "Multi-agent complaint-operations copilot: planner, MCP tools, RAG over policy PDFs, triage agent, verifier and an eval harness on real CFPB complaints."
 requires-python = ">=3.11"
-dependencies = ["mcp>=2.3,<3", "numpy>=1.26", "pypdf>=4", "reportlab>=4", "matplotlib>=3.8"]
+dependencies = ["mcp>=2.3,<3", "numpy>=1.26", "pypdf>=4", "reportlab>=4", "matplotlib>=3.8", "pyyaml>=6"]
 
 [project.optional-dependencies]
 claude = ["anthropic>=2.19"]
@@ -15,7 +15,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
-include = ["copilot*", "evals*"]
+include = ["copilot*", "evals*", "deployment*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

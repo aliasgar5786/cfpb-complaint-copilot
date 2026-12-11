@@ -1,0 +1,718 @@
+{
+ "weeks": [
+  {
+   "week_of": "2025-10-27",
+   "A": {
+    "complaints": 3,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.667,
+    "auto_route_accuracy_ci95": [
+     0.208,
+     0.939
+    ],
+    "misroutes": 1,
+    "sent_to_human": 0,
+    "escalation_recall": null,
+    "escalation_recall_ci95": null,
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "B": {
+    "complaints": 3,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.438,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 0,
+    "escalation_recall": null,
+    "escalation_recall_ci95": null,
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 3,
+    "auto_routed_share": 0.667,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.342,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 1,
+    "escalation_recall": null,
+    "escalation_recall_ci95": null,
+    "missed_escalations": 0,
+    "false_alarms": 0
+   }
+  },
+  {
+   "week_of": "2025-11-03",
+   "A": {
+    "complaints": 40,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.9,
+    "auto_route_accuracy_ci95": [
+     0.769,
+     0.96
+    ],
+    "misroutes": 4,
+    "sent_to_human": 0,
+    "escalation_recall": 0.824,
+    "escalation_recall_ci95": [
+     0.59,
+     0.938
+    ],
+    "missed_escalations": 3,
+    "false_alarms": 2
+   },
+   "B": {
+    "complaints": 40,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.975,
+    "auto_route_accuracy_ci95": [
+     0.871,
+     0.996
+    ],
+    "misroutes": 1,
+    "sent_to_human": 0,
+    "escalation_recall": 0.941,
+    "escalation_recall_ci95": [
+     0.73,
+     0.99
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "C": {
+    "complaints": 40,
+    "auto_routed_share": 0.875,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.901,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 5,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.816,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 2
+   }
+  },
+  {
+   "week_of": "2025-11-10",
+   "A": {
+    "complaints": 28,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.857,
+    "auto_route_accuracy_ci95": [
+     0.685,
+     0.943
+    ],
+    "misroutes": 4,
+    "sent_to_human": 0,
+    "escalation_recall": 0.929,
+    "escalation_recall_ci95": [
+     0.685,
+     0.987
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "B": {
+    "complaints": 28,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.879,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 0,
+    "escalation_recall": 0.857,
+    "escalation_recall_ci95": [
+     0.601,
+     0.96
+    ],
+    "missed_escalations": 2,
+    "false_alarms": 2
+   },
+   "C": {
+    "complaints": 28,
+    "auto_routed_share": 0.857,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.862,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 4,
+    "escalation_recall": 0.929,
+    "escalation_recall_ci95": [
+     0.685,
+     0.987
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 2
+   }
+  },
+  {
+   "week_of": "2025-11-17",
+   "A": {
+    "complaints": 33,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.788,
+    "auto_route_accuracy_ci95": [
+     0.622,
+     0.893
+    ],
+    "misroutes": 7,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.741,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 4
+   },
+   "B": {
+    "complaints": 33,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.97,
+    "auto_route_accuracy_ci95": [
+     0.847,
+     0.995
+    ],
+    "misroutes": 1,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.741,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 33,
+    "auto_routed_share": 0.788,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.871,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 7,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.741,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 4
+   }
+  },
+  {
+   "week_of": "2025-11-24",
+   "A": {
+    "complaints": 17,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.882,
+    "auto_route_accuracy_ci95": [
+     0.657,
+     0.967
+    ],
+    "misroutes": 2,
+    "sent_to_human": 0,
+    "escalation_recall": 0.667,
+    "escalation_recall_ci95": [
+     0.208,
+     0.939
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "B": {
+    "complaints": 17,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.816,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 0,
+    "escalation_recall": 0.667,
+    "escalation_recall_ci95": [
+     0.208,
+     0.939
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "C": {
+    "complaints": 17,
+    "auto_routed_share": 0.882,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.796,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 2,
+    "escalation_recall": 0.667,
+    "escalation_recall_ci95": [
+     0.208,
+     0.939
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 2
+   }
+  },
+  {
+   "week_of": "2025-12-01",
+   "A": {
+    "complaints": 21,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.905,
+    "auto_route_accuracy_ci95": [
+     0.711,
+     0.973
+    ],
+    "misroutes": 2,
+    "sent_to_human": 0,
+    "escalation_recall": 0.667,
+    "escalation_recall_ci95": [
+     0.354,
+     0.879
+    ],
+    "missed_escalations": 3,
+    "false_alarms": 0
+   },
+   "B": {
+    "complaints": 21,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.845,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.701,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 21,
+    "auto_routed_share": 0.905,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.832,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 2,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.701,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   }
+  },
+  {
+   "week_of": "2025-12-08",
+   "A": {
+    "complaints": 11,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.727,
+    "auto_route_accuracy_ci95": [
+     0.434,
+     0.903
+    ],
+    "misroutes": 3,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.566,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "B": {
+    "complaints": 11,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.818,
+    "auto_route_accuracy_ci95": [
+     0.523,
+     0.949
+    ],
+    "misroutes": 2,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.566,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 11,
+    "auto_routed_share": 0.727,
+    "auto_route_accuracy": 0.875,
+    "auto_route_accuracy_ci95": [
+     0.529,
+     0.978
+    ],
+    "misroutes": 1,
+    "sent_to_human": 3,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.566,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   }
+  },
+  {
+   "week_of": "2025-12-15",
+   "A": {
+    "complaints": 20,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.8,
+    "auto_route_accuracy_ci95": [
+     0.584,
+     0.919
+    ],
+    "misroutes": 4,
+    "sent_to_human": 0,
+    "escalation_recall": 0.875,
+    "escalation_recall_ci95": [
+     0.529,
+     0.978
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "B": {
+    "complaints": 20,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.85,
+    "auto_route_accuracy_ci95": [
+     0.64,
+     0.948
+    ],
+    "misroutes": 3,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.676,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 20,
+    "auto_routed_share": 0.65,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.772,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 7,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.676,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 1
+   }
+  },
+  {
+   "week_of": "2025-12-22",
+   "A": {
+    "complaints": 17,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.824,
+    "auto_route_accuracy_ci95": [
+     0.59,
+     0.938
+    ],
+    "misroutes": 3,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.701,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 1
+   },
+   "B": {
+    "complaints": 17,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.824,
+    "auto_route_accuracy_ci95": [
+     0.59,
+     0.938
+    ],
+    "misroutes": 3,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.701,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 17,
+    "auto_routed_share": 0.706,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.757,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 5,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.701,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 1
+   }
+  },
+  {
+   "week_of": "2025-12-29",
+   "A": {
+    "complaints": 10,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.7,
+    "auto_route_accuracy_ci95": [
+     0.397,
+     0.892
+    ],
+    "misroutes": 3,
+    "sent_to_human": 0,
+    "escalation_recall": 0.667,
+    "escalation_recall_ci95": [
+     0.208,
+     0.939
+    ],
+    "missed_escalations": 1,
+    "false_alarms": 1
+   },
+   "B": {
+    "complaints": 10,
+    "auto_routed_share": 1.0,
+    "auto_route_accuracy": 0.9,
+    "auto_route_accuracy_ci95": [
+     0.596,
+     0.982
+    ],
+    "misroutes": 1,
+    "sent_to_human": 0,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.438,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 0
+   },
+   "C": {
+    "complaints": 10,
+    "auto_routed_share": 0.6,
+    "auto_route_accuracy": 1.0,
+    "auto_route_accuracy_ci95": [
+     0.61,
+     1.0
+    ],
+    "misroutes": 0,
+    "sent_to_human": 4,
+    "escalation_recall": 1.0,
+    "escalation_recall_ci95": [
+     0.438,
+     1.0
+    ],
+    "missed_escalations": 0,
+    "false_alarms": 1
+   }
+  }
+ ],
+ "summary": {
+  "A": {
+   "complaints": 200,
+   "auto_routed_share": 1.0,
+   "auto_route_accuracy": 0.835,
+   "auto_route_accuracy_ci95": [
+    0.777,
+    0.88
+   ],
+   "misroutes": 33,
+   "sent_to_human": 0,
+   "escalation_recall": 0.873,
+   "escalation_recall_ci95": [
+    0.782,
+    0.93
+   ],
+   "missed_escalations": 10,
+   "false_alarms": 11
+  },
+  "B": {
+   "complaints": 200,
+   "auto_routed_share": 1.0,
+   "auto_route_accuracy": 0.945,
+   "auto_route_accuracy_ci95": [
+    0.904,
+    0.969
+   ],
+   "misroutes": 11,
+   "sent_to_human": 0,
+   "escalation_recall": 0.949,
+   "escalation_recall_ci95": [
+    0.877,
+    0.98
+   ],
+   "missed_escalations": 4,
+   "false_alarms": 4
+  },
+  "C": {
+   "complaints": 200,
+   "auto_routed_share": 0.8,
+   "auto_route_accuracy": 0.994,
+   "auto_route_accuracy_ci95": [
+    0.965,
+    0.999
+   ],
+   "misroutes": 1,
+   "sent_to_human": 40,
+   "escalation_recall": 0.975,
+   "escalation_recall_ci95": [
+    0.912,
+    0.993
+   ],
+   "missed_escalations": 2,
+   "false_alarms": 13
+  }
+ },
+ "gates": {
+  "A": [
+   {
+    "gate": "Auto-route accuracy",
+    "metric": "auto_route_accuracy",
+    "value": 0.835,
+    "threshold": ">= 0.95",
+    "pass": false
+   },
+   {
+    "gate": "Escalation recall",
+    "metric": "escalation_recall",
+    "value": 0.873,
+    "threshold": ">= 0.95",
+    "pass": false
+   },
+   {
+    "gate": "Missed escalations",
+    "metric": "missed_escalations",
+    "value": 10,
+    "threshold": "<= 3",
+    "pass": false
+   },
+   {
+    "gate": "Auto-routed share",
+    "metric": "auto_routed_share",
+    "value": 1.0,
+    "threshold": ">= 0.7",
+    "pass": true
+   }
+  ],
+  "B": [
+   {
+    "gate": "Auto-route accuracy",
+    "metric": "auto_route_accuracy",
+    "value": 0.945,
+    "threshold": ">= 0.95",
+    "pass": false
+   },
+   {
+    "gate": "Escalation recall",
+    "metric": "escalation_recall",
+    "value": 0.949,
+    "threshold": ">= 0.95",
+    "pass": false
+   },
+   {
+    "gate": "Missed escalations",
+    "metric": "missed_escalations",
+    "value": 4,
+    "threshold": "<= 3",
+    "pass": false
+   },
+   {
+    "gate": "Auto-routed share",
+    "metric": "auto_routed_share",
+    "value": 1.0,
+    "threshold": ">= 0.7",
+    "pass": true
+   }
+  ],
+  "C": [
+   {
+    "gate": "Auto-route accuracy",
+    "metric": "auto_route_accuracy",
+    "value": 0.994,
+    "threshold": ">= 0.95",
+    "pass": true
+   },
+   {
+    "gate": "Escalation recall",
+    "metric": "escalation_recall",
+    "value": 0.975,
+    "threshold": ">= 0.95",
+    "pass": true
+   },
+   {
+    "gate": "Missed escalations",
+    "metric": "missed_escalations",
+    "value": 2,
+    "threshold": "<= 3",
+    "pass": true
+   },
+   {
+    "gate": "Auto-routed share",
+    "metric": "auto_routed_share",
+    "value": 0.8,
+    "threshold": ">= 0.7",
+    "pass": true
+   }
+  ]
+ },
+ "go": {
+  "A": false,
+  "B": false,
+  "C": true
+ }
+}

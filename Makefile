@@ -1,4 +1,4 @@
-.PHONY: install data kb test eval eval-claude gate demo mcp
+.PHONY: install data kb test eval eval-claude gate demo mcp shadow
 
 install:
 	pip install -e ".[dev]"
@@ -33,3 +33,6 @@ demo:
 
 mcp:             ## run the MCP server over stdio (add it to Claude Desktop / Claude Code)
 	python -m copilot.mcp_server.server
+
+shadow:          ## deployment kit: replay held-out complaints week by week and apply the pilot gates
+	python -m deployment.shadow_mode

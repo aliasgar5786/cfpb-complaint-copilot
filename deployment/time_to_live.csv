@@ -1,0 +1,7 @@
+team,stage,owner,planned_start,planned_end,actual_start,actual_end,exit_criteria_met,notes
+Intake team 1,1 Discover,Deployment lead,2027-01-04,2027-01-15,,,,"Planning dates (example); fill actuals as the pilot runs"
+Intake team 1,2 Design,Deployment lead,2027-01-18,2027-01-22,,,,
+Intake team 1,3 Configure,Engineer,2027-01-18,2027-01-22,,,,Overlaps Design
+Intake team 1,4 Shadow,Deployment lead,2027-01-25,2027-02-19,,,,Gates in gates.yaml
+Intake team 1,5 Assist,Team lead,2027-02-22,2027-03-19,,,,
+Intake team 1,6 Auto-route and hand off,Deployment lead,2027-03-22,2027-03-26,,,,Time to live target: 10 weeks
