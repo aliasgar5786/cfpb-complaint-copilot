@@ -2,6 +2,13 @@
 
 [![CI](https://github.com/aliasgar5786/cfpb-complaint-copilot/actions/workflows/ci.yml/badge.svg)](https://github.com/aliasgar5786/cfpb-complaint-copilot/actions/workflows/ci.yml)
 
+## Results in plain English
+
+- **Headline:** the copilot routes consumer complaints to the right product **94.5%** of the time, versus **83.5%** for a standard keyword model, on 200 real CFPB complaints it had not seen.
+- **What it means:** about 1 in 6 complaints that the simple model misroutes, the copilot gets right, and a checker step catches 99.4% of planted errors before anything reaches an analyst.
+- **Compared with:** before a blind re-check of disputed labels the two looked tied (83% vs 81%), because the official labels were wrong in about half of the disputed cases.
+- **Caveat:** the Claude numbers are a preview run inside Claude Code, not yet a run through the API.
+
 **Agentic RAG + MCP copilot for consumer-finance complaint triage, evaluated on 1,200 real CFPB complaints.**
 
 **Headline:** on 200 held-out complaints, CFPB's own labels made zero-shot Claude look no better than a TF-IDF
