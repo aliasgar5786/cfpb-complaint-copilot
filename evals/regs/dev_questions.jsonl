@@ -1,0 +1,50 @@
+{"qid": "D001", "question": "How long does a lender have to correct a loan and pay the borrower back after the borrower tells us which fix they chose?", "gold": "1026-31-31-h-Interp-2", "style": "natural"}
+{"qid": "D002", "question": "Customer signed a home equity refinance on Friday but only got the cancellation notice the following Monday. When does their window to back out end?", "gold": "1026-23-23-a-3-Interp-1", "style": "natural"}
+{"qid": "D003", "question": "dedicated contact for late mortgage borrower until when", "gold": "1024-40-a-2", "style": "keyword"}
+{"qid": "D004", "question": "Cardholder says we raised their variable card APR by increasing the margin even though the benchmark rate didn't move. Is that allowed?", "gold": "1026-55-55-b-2-Interp-1", "style": "natural"}
+{"qid": "D005", "question": "The new servicer sent a collections reminder during the first two months after the loan was transferred. Does that mean they treated the payment as late?", "gold": "1024-33-33-c-1-Interp-2", "style": "natural"}
+{"qid": "D006", "question": "exempt down payment assistance loan required disclosures", "gold": "1026-3-h-6", "style": "keyword"}
+{"qid": "D007", "question": "A customer's card rate jumped after a late payment. What did we have to tell them about that higher rate when the account was opened?", "gold": "1026-6-6-a-1-ii-Interp-11", "style": "natural"}
+{"qid": "D008", "question": "joint account holders opting out of affiliate marketing", "gold": "1022-23-a-2", "style": "keyword"}
+{"qid": "D009", "question": "A sender greeted the money transfer clerk in English and then did the rest of the transaction in Spanish. Which language do the receipts and disclosures need to be in?", "gold": "1005-31-31-g-Interp-2", "style": "natural"}
+{"qid": "D010", "question": "Do per-transaction fees on the prepaid side of a card that can also draw on a credit line have to be shown in the credit account's opening disclosures?", "gold": "1026-6-6-b-2-Interp-1", "style": "natural"}
+{"qid": "D011", "question": "Borrower cancelled their home equity loan within the three-day window. Do we have to refund the building permit fee they paid to the city?", "gold": "1026-23-23-d-2-Interp-2", "style": "natural"}
+{"qid": "D012", "question": "deadline to send monthly mortgage statement", "gold": "1026-41-b", "style": "keyword"}
+{"qid": "D013", "question": "Can we use different wording on mortgage statements for borrowers in bankruptcy, like calling the amount due something else?", "gold": "1026-41-41-f-Interp-2", "style": "natural"}
+{"qid": "D014", "question": "Is there an ongoing exception that lets a bank give an estimated exchange rate when a customer sends money abroad to be paid out in local currency?", "gold": "1005-32-b-4", "style": "natural"}
+{"qid": "D015", "question": "We bought another bank's credit card accounts and repriced them within six months. Which of those rate increases do we still have to periodically re-check?", "gold": "1026-59-g-2", "style": "natural"}
+{"qid": "D016", "question": "On the closing statement, when does it say the closing costs paid before closing are the same as what the original estimate showed?", "gold": "1026-38-38-i-2-iii-B-Interp-1", "style": "natural"}
+{"qid": "D017", "question": "Delinquent borrower says they lost income due to COVID and isn't on a payment pause plan. What does the servicer have to tell them on the first live call?", "gold": "1024-39-e-1", "style": "natural"}
+{"qid": "D018", "question": "broker urging default on high-cost mortgage test", "gold": "1026-34-34-a-6-Interp-1", "style": "keyword"}
+{"qid": "D019", "question": "When is a card issuer considered to be offering a cardholder agreement for purposes of posting agreements on its website?", "gold": "1026-58-b-5", "style": "natural"}
+{"qid": "D020", "question": "Does a student who hasn't started college yet still have to sign the borrower certification form before we close their private student loan?", "gold": "1026-48-48-e-Interp-1", "style": "natural"}
+{"qid": "D021", "question": "A spouse who co-owns the house but isn't on the note wants to cancel the refinance. Do they count as a consumer with that right?", "gold": "1026-2-a-11", "style": "natural"}
+{"qid": "D022", "question": "layout of ARM first rate adjustment notice table", "gold": "1026-20-d-3", "style": "keyword"}
+{"qid": "D023", "question": "Our ad just says repayment terms can be arranged monthly. Does that count as stating a repayment period that triggers extra disclosures?", "gold": "1026-24-24-d-1-Interp-2", "style": "natural"}
+{"qid": "D024", "question": "lending rule general section: definitions, exemptions, finance charge", "gold": "1026-1-d-1", "style": "keyword"}
+{"qid": "D025", "question": "A consumer couldn't reach a specialty credit bureau to request their free yearly report because its request system was down. What does the bureau have to do?", "gold": "1022-137-b-1", "style": "natural"}
+{"qid": "D026", "question": "loan estimate escrow items: taxes and insurance meaning", "gold": "1026-37-37-g-3-Interp-3", "style": "keyword"}
+{"qid": "D027", "question": "Our state requires its own notice to borrowers when servicing is transferred. Do we still have to send it if we follow the federal transfer notice rules?", "gold": "1024-33-d", "style": "natural"}
+{"qid": "D028", "question": "loan term cap counted from first full month", "gold": "1026-43-43-e-2-ii-Interp-1", "style": "keyword"}
+{"qid": "D029", "question": "Borrower paid off their mortgage early and was charged interest for the rest of the month after payoff. Is that a prepayment penalty?", "gold": "1026-18-18-k-1-Interp-1", "style": "natural"}
+{"qid": "D030", "question": "Can we tell customers a range of dates for when their international transfer will be available to the recipient?", "gold": "1005-31-31-b-2-Interp-1", "style": "natural"}
+{"qid": "D031", "question": "freeze HELOC draws after new state rate cap", "gold": "1026-40-40-f-3-vi-Interp-9", "style": "keyword"}
+{"qid": "D032", "question": "Our bank sends an international wire through a foreign bank we have no relationship with, and that bank sets the rate on deposit. Can we disclose an estimated amount?", "gold": "1005-32-32-a-1-Interp-2", "style": "natural"}
+{"qid": "D033", "question": "loan estimate adjustable rate first change timing", "gold": "1026-37-j-5", "style": "keyword"}
+{"qid": "D034", "question": "In an ad for a home equity line, can we show the opening fees as a range, and how do we handle required property insurance?", "gold": "1026-16-16-d-Interp-2", "style": "natural"}
+{"qid": "D035", "question": "reverse mortgage disclosures given Friday, earliest closing", "gold": "1026-31-31-c-2-Interp-1", "style": "keyword"}
+{"qid": "D036", "question": "Customer was charged an overdraft fee on a debit card purchase and says they never signed up for overdraft coverage. What do we need before charging that fee?", "gold": "1005-17-b-1", "style": "natural"}
+{"qid": "D037", "question": "Is a wire transfer bought with a credit card treated as a purchase on the card statement?", "gold": "1026-8-8-a-Interp-1", "style": "natural"}
+{"qid": "D038", "question": "Do we have to count a guarantor's student loans when checking whether joint applicants can afford a mortgage?", "gold": "1026-43-43-c-2-vi-Interp-2", "style": "natural"}
+{"qid": "D039", "question": "SWIFT or CHIPS wires excluded from consumer transfer protections", "gold": "1005-3-3-c-3-Interp-3", "style": "keyword"}
+{"qid": "D040", "question": "Does the escrow account on a higher-rate mortgage have to include earthquake or credit life insurance the borrower bought voluntarily?", "gold": "1026-35-35-b-1-Interp-2", "style": "natural"}
+{"qid": "D041", "question": "How long can we hold a large check deposit before making the funds available?", "gold": null, "style": "natural"}
+{"qid": "D042", "question": "joint account deposit insurance coverage limit", "gold": null, "style": "keyword"}
+{"qid": "D043", "question": "How many banking days does a customer have to return an unauthorized business ACH debit under the network operating rules?", "gold": null, "style": "natural"}
+{"qid": "D044", "question": "Does a debt collection agency need a state license to collect in every state where the debtors live?", "gold": null, "style": "natural"}
+{"qid": "D045", "question": "cash transaction report threshold for structured deposits", "gold": null, "style": "keyword"}
+{"qid": "D046", "question": "best sourdough starter feeding schedule", "gold": null, "style": "keyword"}
+{"qid": "D047", "question": "What is the weather forecast for Chicago this weekend?", "gold": null, "style": "natural"}
+{"qid": "D048", "question": "How do I reverse a list in Python without modifying the original?", "gold": null, "style": "natural"}
+{"qid": "D049", "question": "Who won the most recent World Cup final?", "gold": null, "style": "natural"}
+{"qid": "D050", "question": "cheap flights Boston to Lisbon in March", "gold": null, "style": "keyword"}

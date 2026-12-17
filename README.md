@@ -8,6 +8,7 @@
 - **What it means:** about 1 in 6 complaints that the simple model misroutes, the copilot gets right, and a checker step catches 99.4% of planted errors before anything reaches an analyst.
 - **Compared with:** before a blind re-check of disputed labels the two looked tied (83% vs 81%), because the official labels were wrong in about half of the disputed cases.
 - **Caveat:** the Claude numbers are a preview run inside Claude Code, not yet a run through the API.
+- **New (Dec 2026): hybrid search with reranking and checked citations over 6,493 paragraphs of CFPB regulations.** On 150 blind questions, the right paragraph is in the top 5 for **83%** with hybrid search plus a reranker, versus **66%** for keyword search (BM25) alone. The citation check blocked 95 to 100% of planted wrong citations, including 98.7% of "right section, wrong paragraph" near misses. The reranker did most of the work, and the "don't answer" threshold is still fragile. Details below and in [docs/WHAT_BROKE_hybrid_search.md](docs/WHAT_BROKE_hybrid_search.md).
 
 **Agentic RAG + MCP copilot for consumer-finance complaint triage, evaluated on 1,200 real CFPB complaints.**
 
@@ -65,6 +66,36 @@ never see CFPB's product and issue labels; the triage line is the triage agent's
    handling a missing sentence is cheaper than a wrong deadline.
 5. **On a 41-chunk knowledge base, the retriever choice barely matters.** BM25, dense (LSA) and hybrid all reach
    0.96 to 0.98 recall@5. The ablation stays in the repo so the comparison is ready when the corpus grows.
+
+## Hybrid search over the regulations (Dec 2026 upgrade)
+
+The policy KB above has 41 chunks, too small for retrieval choices to matter. So I added a second corpus where
+they do: **6,493 paragraphs of CFPB Regulations E, F, V, X and Z** (rule text plus official interpretations,
+770,000 words, public, from consumerfinance.gov). `copilot/regsearch/` searches it with BM25, dense vectors
+(bge-small, local ONNX, no API key), Reciprocal Rank Fusion, and a cross-encoder reranker over the top 30.
+Every answer sentence must pass a citation check: the cited paragraph was retrieved for this question, every
+number in the sentence is in that paragraph, and at least 70% of its content words are too.
+
+| Blind set, 150 questions (written by a separate agent) | Right paragraph in top 5 | Top 1 | p50 latency (CPU) |
+|---|---|---|---|
+| BM25 | 66.0% | 37.3% | 10 ms |
+| Dense (bge-small) | 64.7% | 40.0% | 96 ms |
+| Hybrid (RRF) | 72.0% | 40.7% | 116 ms |
+| BM25 + rerank | 82.0% | 52.7% | 905 ms |
+| **Hybrid + rerank** | **82.7%** | **52.7%** | 1,026 ms |
+
+Hybrid + rerank beats BM25 by +16.7 points (95% CI +10.0 to +23.3) and plain hybrid by +10.7 (+5.3 to +16.7).
+Hybrid over BM25 alone is +6.0 (CI 0.0 to +12.7): real but small, and it nearly disappears once the reranker
+runs. With a threshold picked on a separate dev set, it declined 22 of 25 questions the regulations don't
+answer and wrongly declined 11% of answerable ones. Full tables: [evals/regs/RESULTS.md](evals/regs/RESULTS.md).
+
+```
+$ python -m copilot.regsearch.cli "consumer liability for stolen debit card reported after two business days"
+... the consumer must notify the financial institution within 60 calendar days after the periodic statement was
+sent; otherwise, the consumer faces unlimited liability ... [Comment 1005.6(b)(3)-1]
+... up to $50 if the consumer notifies the financial institution within two business days ... and up to $500 if
+the consumer notifies the institution after two business days ... [Comment 1005.6(b)(3)-1]
+```
 
 ## Architecture
 
@@ -187,6 +218,11 @@ make test                        # unit + end-to-end tests (spins up the MCP ser
 make demo                        # one traced question
 make eval                        # full offline eval + CI gate (~1 min)
 
+# Hybrid search over the regulations
+pip install -e ".[hybrid]"       # fastembed: local ONNX models, no API key
+make regs                        # download + chunk Regulations E, F, V, X, Z (~5 min)
+make eval-regs                   # retrieval ablation + citation fault injection (~45 min on 4 CPUs, mostly embedding)
+
 # Claude backend
 pip install -e ".[claude]"
 ant auth login                   # or set ANTHROPIC_API_KEY
@@ -241,7 +277,10 @@ data/            complaints.jsonl, policy PDFs and their sources
   adjudicator from a different model family.
 * The offline synthesizer is extractive, so it misses facts that span sentences (most blind-set misses). The
   Claude synthesizer is the fix. Measure it on the blind set.
-* Grow the KB to see whether hybrid retrieval pulls ahead of BM25 once there's more text.
+* ~~Grow the KB to see whether hybrid retrieval pulls ahead of BM25 once there's more text.~~ Done with the
+  regulations corpus: hybrid beats BM25 by 6 points before reranking, and a reranker adds 11 more.
+* Replace the absolute rerank-score threshold for declining (see WHAT_BROKE item 3), and let the Claude
+  synthesizer pick between near-miss paragraphs such as the $50 / $500 / unlimited liability tiers.
 * Reply drafts aren't graded yet. The next eval is an LLM-judge rubric based on the writing guide (KB-205),
   calibrated against hand grades.
 

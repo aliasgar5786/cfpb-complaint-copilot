@@ -1,0 +1,27 @@
+{
+ "clean": {
+  "n": 150,
+  "rate": 1.0
+ },
+ "number_changed": {
+  "n": 85,
+  "rate": 0.9529411764705882
+ },
+ "cite_random": {
+  "n": 150,
+  "rate": 1.0
+ },
+ "cite_sibling": {
+  "n": 150,
+  "rate": 0.9866666666666667
+ },
+ "claim_from_sibling": {
+  "n": 148,
+  "rate": 0.9594594594594594
+ },
+ "cite_unretrieved": {
+  "n": 150,
+  "rate": 1.0
+ },
+ "_note": "rate = share caught (blocked) for faults; share kept for clean"
+}

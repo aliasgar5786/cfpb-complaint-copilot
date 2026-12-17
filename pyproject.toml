@@ -7,6 +7,7 @@ dependencies = ["mcp>=2.3,<3", "numpy>=1.26", "pypdf>=4", "reportlab>=4", "matpl
 
 [project.optional-dependencies]
 claude = ["anthropic>=2.19"]
+hybrid = ["fastembed>=0.10"]
 wandb = ["wandb"]
 dev = ["pytest>=8"]
 

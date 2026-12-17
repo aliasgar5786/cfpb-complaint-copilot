@@ -36,3 +36,11 @@ mcp:             ## run the MCP server over stdio (add it to Claude Desktop / Cl
 
 shadow:          ## deployment kit: replay held-out complaints week by week and apply the pilot gates
 	python -m deployment.shadow_mode
+
+regs:            ## download CFPB regulations E, F, V, X, Z and cut them into paragraph chunks
+	python scripts/fetch_regs.py
+
+eval-regs:       ## hybrid search ablation + citation fault injection over the regulations (needs .[hybrid])
+	python -m evals.regs.run_retrieval
+	python -m evals.regs.citation_eval
+	python -m evals.regs.report

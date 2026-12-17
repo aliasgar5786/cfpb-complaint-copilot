@@ -6,3 +6,4 @@ wandb/
 .env
 *.egg-info/
 build/
+data/regs/cache/
