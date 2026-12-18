@@ -35,7 +35,7 @@ Corpus: {r['corpus_chunks']:,} paragraphs of CFPB Regulations E, F, V, X and Z (
 interpretations), downloaded from consumerfinance.gov. Dense model: {r['dense_model']}. Rerank: cross-encoder
 ms-marco-MiniLM-L-6-v2 over the top 30. Blind set: 150 answerable questions written by a separate agent from the
 paragraph text only, plus 25 questions the corpus can't answer. A hit counts only if it is the exact paragraph
-the question was written from ("same-paragraph" also accepts the rule and its official comments).
+the question was written from ("same-paragraph" also accepts another official comment on the same paragraph; it does not link a rule to its comments).
 
 ## Retrieval (blind, n=150)
 
