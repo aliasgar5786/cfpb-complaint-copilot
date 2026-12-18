@@ -69,8 +69,9 @@ def _best_sentences(q, text, n):
     return ranked[:n]
 
 
-def answer(index: RegIndex, q: str, k: int = 5, decline_below: float = -2.0, rerank: bool = True) -> Answer:
-    hits = index.search(q, k=k, mode="hybrid", rerank=rerank)
+def answer(index: RegIndex, q: str, k: int = 5, decline_below: float = -2.0, rerank: bool = True,
+           mode: str = "hybrid") -> Answer:
+    hits = index.search(q, k=k, mode=mode, rerank=rerank)
     ans = Answer(q, retrieved=[h.chunk.chunk_id for h in hits])
     if not hits or (rerank and hits[0].score < decline_below):
         ans.declined = True

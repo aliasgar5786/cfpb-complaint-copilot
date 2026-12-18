@@ -29,7 +29,10 @@ def load(name):
 
 
 def family(cid):
-    """Same paragraph family: a rule paragraph and the comments on it."""
+    """Loose match: official comments on the same paragraph count as one family.
+
+    Note: this does NOT link a rule paragraph (1026-42-f-2) to its comments (1026-42-42-f-2-i-Interp-3),
+    because comment ids repeat the section number. Kept as-is so the published numbers reproduce."""
     return cid.split("-Interp-")[0]
 
 

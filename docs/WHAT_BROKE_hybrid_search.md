@@ -60,7 +60,10 @@ embeds in batches with progress lines and caches the vectors (float16, keyed by 
   (keyword-style questions: BM25 69.8% vs natural 64.5%). Real analyst queries are probably harder.
 - "Clean claims kept 100%" is easy because the claims are copied sentences. A generative model that paraphrases
   would fail the 70% word-overlap rule more often; that run needs an API key.
-- Gold is a single paragraph. Accepting the rule plus its own comments ("same paragraph family") moves
-  hybrid + rerank from 82.7% to 84.0% in the top 5.
+- Gold is a single paragraph. A looser score that also accepts another official comment on the same
+  paragraph moves hybrid + rerank from 82.7% to 84.0% in the top 5. (Corrected Dec 18: an earlier version of
+  this line said it also accepted the rule paragraph a comment explains. It did not: comment ids repeat the
+  section number, so the check only linked comments to sibling comments. The ai-launch-gate case study uses a
+  fixed check that does link rules and their comments.)
 - Regulation text is a public summary corpus, not legal advice, and it is a snapshot of consumerfinance.gov
   as of Dec 17, 2026.
